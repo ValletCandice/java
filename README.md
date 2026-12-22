@@ -62,3 +62,11 @@ GitHub
 
 
 
+
+
+Bilan du projet
+
+
+
+Ce projet m'a permis de m'exercé et de voir mes différentes erreurs de programmation. J'ai pu préparer mon TP noté comme il le fallait.  
+
