@@ -52,13 +52,16 @@ public class TPBFestival {
         test[2] = billet4;
         test[3] = new BadgeStaff("Karim", "Barman");
         
-        for (Scannable scannable : test) {
-            if(scannable.accesAutorise("samedi")){
-                System.out.println("Ok");
-            }else{
-                System.out.println("Refuse");
-            }
-        }
+        int numero = 1;
+
+for (Scannable scannable : test) {
+    if (scannable.accesAutorise("samedi")) {
+        System.out.println("Élément " + numero + " : accès autorisé");
+    } else {
+        System.out.println("Élément " + numero + " : accès refusé");
+    }
+    numero++;
+}
         
 
     }
