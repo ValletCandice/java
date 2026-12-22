@@ -1,0 +1,64 @@
+Projet Java – Gestion d'un festival
+
+
+
+Contexte du projet
+
+
+
+Ce projet a été réalisé pour s'entrainer au TP noté Final en programmation Java. Il porte sur la gestion des billets et des accès à un festival.
+
+
+
+Objectifs
+
+
+
+L'objectif est d'utiliser les notions de programmation en Java abordé durant le premier semestre, notamment la création de classes, l'héritage et les interfaces.
+
+
+
+Fonctionnalités réalisées
+
+
+
+Gestion des billets pour le festival.
+
+
+
+Gestion des billets à la journée.
+
+
+
+Gestion des pass 3 jours.
+
+
+
+Gestion des badges du personnel.
+
+
+
+Utilisation d'une interface pour les éléments pouvant être scannés.
+
+
+
+Technologies utilisées
+
+
+
+Java
+
+
+
+NetBeans
+
+
+
+Git
+
+
+
+GitHub
+
+
+
